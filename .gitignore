@@ -1,0 +1,7 @@
+data
+test_program
+.venv
+uv.lock
+__pycache__
+*.pt
+model

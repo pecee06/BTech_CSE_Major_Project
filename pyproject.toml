@@ -1,0 +1,9 @@
+[project]
+name = "btech-cse-major-project"
+version = "0.1.0"
+description = "Crack detection in walls via image segmentation & stitching"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ultralytics>=8.4.41",
+]
